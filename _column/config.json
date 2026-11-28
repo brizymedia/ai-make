@@ -797,6 +797,18 @@
     "name": "검색 스팸 정책 — 하면 안 되는 것",
     "keyword": "{city} 검색 스팸 정책",
     "angle": "Google 검색 센터 공식"
+   },
+   {
+    "id": "review-snippet-self-serving",
+    "name": "홈페이지 별점 표시 · 리뷰 스니펫",
+    "keyword": "{city} 홈페이지 별점",
+    "angle": "Google 검색 센터 공식"
+   },
+   {
+    "id": "google-business-service-area",
+    "name": "방문 서비스 업체 서비스 지역 설정",
+    "keyword": "{city} 구글 서비스 지역",
+    "angle": "Google 비즈니스 프로필 공식"
    }
   ]
  }
