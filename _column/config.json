@@ -809,6 +809,18 @@
     "name": "방문 서비스 업체 서비스 지역 설정",
     "keyword": "{city} 구글 서비스 지역",
     "angle": "Google 비즈니스 프로필 공식"
+   },
+   {
+    "id": "canonical-duplicate-urls",
+    "name": "같은 내용 여러 주소 정리(canonical)",
+    "keyword": "{city} 중복 페이지 정리",
+    "angle": "Google 검색 센터 공식"
+   },
+   {
+    "id": "google-business-services",
+    "name": "구글 비즈니스 서비스 목록",
+    "keyword": "{city} 구글 비즈니스 서비스",
+    "angle": "Google 비즈니스 프로필 공식"
    }
   ]
  }
