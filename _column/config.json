@@ -821,6 +821,18 @@
     "name": "구글 비즈니스 서비스 목록",
     "keyword": "{city} 구글 비즈니스 서비스",
     "angle": "Google 비즈니스 프로필 공식"
+   },
+   {
+    "id": "google-business-special-hours",
+    "name": "구글 비즈니스 특별 영업시간",
+    "keyword": "{city} 구글 특별 영업시간",
+    "angle": "Google 비즈니스 프로필 공식"
+   },
+   {
+    "id": "core-web-vitals",
+    "name": "Core Web Vitals 보고서",
+    "keyword": "{city} 홈페이지 속도 점검",
+    "angle": "Search Console 고객센터 공식"
    }
   ]
  }
