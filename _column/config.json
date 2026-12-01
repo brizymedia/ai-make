@@ -833,6 +833,18 @@
     "name": "Core Web Vitals 보고서",
     "keyword": "{city} 홈페이지 속도 점검",
     "angle": "Search Console 고객센터 공식"
+   },
+   {
+    "id": "google-business-products",
+    "name": "구글 비즈니스 제품 편집기",
+    "keyword": "{city} 구글 비즈니스 제품",
+    "angle": "Google 비즈니스 프로필 공식"
+   },
+   {
+    "id": "search-console-removals",
+    "name": "Search Console 삭제 도구",
+    "keyword": "{city} 검색결과 삭제",
+    "angle": "Search Console 고객센터 공식"
    }
   ]
  }
