@@ -845,6 +845,18 @@
     "name": "Search Console 삭제 도구",
     "keyword": "{city} 검색결과 삭제",
     "angle": "Search Console 고객센터 공식"
+   },
+   {
+    "id": "google-business-managers",
+    "name": "구글 비즈니스 관리자 추가",
+    "keyword": "{city} 구글 비즈니스 관리자",
+    "angle": "Google 비즈니스 프로필 공식"
+   },
+   {
+    "id": "google-business-attributes",
+    "name": "구글 비즈니스 속성",
+    "keyword": "{city} 구글 비즈니스 속성",
+    "angle": "Google 비즈니스 프로필 공식"
    }
   ]
  }
