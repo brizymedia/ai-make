@@ -857,6 +857,18 @@
     "name": "구글 비즈니스 속성",
     "keyword": "{city} 구글 비즈니스 속성",
     "angle": "Google 비즈니스 프로필 공식"
+   },
+   {
+    "id": "search-console-change-of-address",
+    "name": "Search Console 주소 변경 알림",
+    "keyword": "{city} 홈페이지 도메인 변경",
+    "angle": "Search Console 고객센터 공식"
+   },
+   {
+    "id": "search-console-manual-actions",
+    "name": "Search Console 직접 조치 보고서",
+    "keyword": "{city} 구글 직접 조치",
+    "angle": "Search Console 고객센터 공식"
    }
   ]
  }
