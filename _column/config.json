@@ -869,6 +869,18 @@
     "name": "Search Console 직접 조치 보고서",
     "keyword": "{city} 구글 직접 조치",
     "angle": "Search Console 고객센터 공식"
+   },
+   {
+    "id": "google-review-report-removal",
+    "name": "구글 부적절한 리뷰 신고",
+    "keyword": "{city} 구글 리뷰 신고",
+    "angle": "Google 비즈니스 프로필 공식"
+   },
+   {
+    "id": "search-console-security-issues",
+    "name": "Search Console 보안 문제 보고서",
+    "keyword": "{city} 홈페이지 해킹 확인",
+    "angle": "Search Console 고객센터 공식"
    }
   ]
  }
