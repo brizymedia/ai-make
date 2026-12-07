@@ -27,7 +27,7 @@ var ALLOW_RESIGN     = false;                  // true 로 두면 이미 서명�
 function doGet(e) {
   var p = (e && e.parameter) || {};
   if (p.id) return json_(getContract_(p.id));
-  return json_({ ok: true, service: 'keungil-bridge-contract', version: 1, time: new Date().toISOString() });
+  return json_({ ok: true, service: 'keungil-bridge-contract', version: 2, time: new Date().toISOString() });
 }
 
 function doPost(e) {
@@ -39,9 +39,11 @@ function doPost(e) {
   try {
     lock.waitLock(20000);
     switch (body.action) {
-      case 'ping':  return json_({ ok: true, version: 1 });
+      case 'ping':  return json_({ ok: true, version: 2 });
       case 'store': return json_(storeContract_(body));
       case 'sign':  return json_(signContract_(body));
+      case 'update': return json_(updateContract_(body));   // 서명 전 계약서 고치기 (관리자 키)
+      case 'list':   return json_(listContracts_(body));    // 계약 대장 검색 (관리자 키)
       default:      return json_({ ok: false, error: '알 수 없는 요청입니다' });
     }
   } catch (err) {
@@ -73,6 +75,63 @@ function getContract_(id) {
     out.pdfUrl = rec.pdfUrl; out.sig = rec.sig || '';
   }
   return out;
+}
+
+
+/* ══ 관리자: 고치기 · 찾기 ═══════════════════════════
+ * 둘 다 스크립트 속성 ADMIN_KEY(관리자 키)가 맞아야 한다. 속성이 비어 있으면 거절한다.
+ * 키는 코드에 적지 말고 「프로젝트 설정 → 스크립트 속성」에만 넣는다. */
+function adminCheck_(key) {
+  var want = PropertiesService.getScriptProperties().getProperty('ADMIN_KEY');
+  if (!want) throw new Error('관리자 키가 설정되지 않았습니다 (스크립트 속성 ADMIN_KEY 를 먼저 넣어 주세요)');
+  var got = String(key || '');
+  var diff = want.length ^ got.length;                       // 길이 다르면 불일치
+  for (var i = 0; i < want.length; i++) diff |= want.charCodeAt(i) ^ (got.charCodeAt(i) || 0);
+  if (diff !== 0) throw new Error('관리자 키가 맞지 않습니다');
+}
+
+/* 서명 전(pending) 계약서만 내용을 바꾼다. 링크(문서 ID)는 그대로. 서명된 계약은 거절한다. */
+function updateContract_(body) {
+  adminCheck_(body.key);
+  var c = body.contract, id = String(body.id || '').trim();
+  if (!c || !c.cl || !c.pj) throw new Error('계약 내용이 비어 있습니다');
+  var rec = readRecord_(id);
+  if (!rec) throw new Error('계약서를 찾을 수 없습니다');
+  if (rec.status === 'signed') throw new Error('서명이 끝난 계약서는 고칠 수 없습니다. 복사해서 새 계약서로 만들어 주세요');
+  var old = { at: new Date().toISOString(), hash: rec.hash || '', contract: rec.contract };
+  rec.history = (rec.history || []).concat([old]).slice(-20);   // 고치기 전 내용을 남긴다
+  rec.contract  = c;
+  rec.hash      = body.hash || sha256_(JSON.stringify(stripApi_(c)));
+  rec.updatedAt = new Date().toISOString();
+  writeRecord_(rec);
+  appendLog_({ id: id, status: '수정', contract: c, hash: rec.hash });
+  return { ok: true, id: id };
+}
+
+/* 계약 대장(스프레드시트)에서 찾는다. 문서ID마다 가장 최근 행, 한 번이라도 서명완료면 서명으로 본다. */
+function listContracts_(body) {
+  adminCheck_(body.key);
+  var q = String(body.q || '').trim().toLowerCase();
+  var sh = logSheet_();
+  var last = sh.getLastRow();
+  if (last < 2) return { ok: true, items: [] };
+  var rows = sh.getRange(2, 1, last - 1, 19).getValues();
+  var seen = {}, out = [];
+  for (var i = rows.length - 1; i >= 0; i--) {            // 최근 행부터
+    var r = rows[i], id = String(r[1] || '');
+    if (!id) continue;
+    if (seen[id]) { if (String(r[2]) === '서명완료') seen[id].status = 'signed'; continue; }
+    var it = { id: id, status: String(r[2]) === '서명완료' ? 'signed' : 'pending',
+               no: String(r[3] || ''), title: String(r[4] || ''), domain: String(r[5] || ''),
+               org: String(r[7] || ''), name: String(r[8] || ''), tel: String(r[9] || ''),
+               total: Number(r[11]) || 0,
+               at: r[0] instanceof Date ? kst_(r[0].toISOString()).slice(0, 16) : String(r[0] || '') };
+    seen[id] = it; out.push(it);
+  }
+  if (q) out = out.filter(function (it) {
+    return [it.id, it.no, it.title, it.domain, it.org, it.name, it.tel].join(' ').toLowerCase().indexOf(q) >= 0;
+  });
+  return { ok: true, items: out.slice(0, 60), total: out.length };
 }
 
 
