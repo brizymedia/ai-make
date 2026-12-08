@@ -881,6 +881,18 @@
     "name": "Search Console 보안 문제 보고서",
     "keyword": "{city} 홈페이지 해킹 확인",
     "angle": "Search Console 고객센터 공식"
+   },
+   {
+    "id": "search-console-disavow",
+    "name": "Search Console 링크 거부",
+    "keyword": "{city} 스팸 백링크 거부",
+    "angle": "Search Console 고객센터 공식"
+   },
+   {
+    "id": "google-business-guidelines",
+    "name": "구글 비즈니스 정보 가이드라인",
+    "keyword": "{city} 구글 비즈니스 가이드라인",
+    "angle": "Google 비즈니스 프로필 공식"
    }
   ]
  }
