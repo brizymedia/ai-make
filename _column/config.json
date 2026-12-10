@@ -893,6 +893,18 @@
     "name": "구글 비즈니스 정보 가이드라인",
     "keyword": "{city} 구글 비즈니스 가이드라인",
     "angle": "Google 비즈니스 프로필 공식"
+   },
+   {
+    "id": "search-console-outdated-content",
+    "name": "오래된 콘텐츠 새로고침 도구",
+    "keyword": "{city} 구글 검색 옛날 정보 삭제",
+    "angle": "Search Console 고객센터 공식"
+   },
+   {
+    "id": "google-business-edit-reverify",
+    "name": "구글 비즈니스 정보 수정·재인증",
+    "keyword": "{city} 구글 비즈니스 정보 수정",
+    "angle": "Google 비즈니스 프로필 공식"
    }
   ]
  }
