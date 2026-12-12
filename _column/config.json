@@ -905,6 +905,18 @@
     "name": "구글 비즈니스 정보 수정·재인증",
     "keyword": "{city} 구글 비즈니스 정보 수정",
     "angle": "Google 비즈니스 프로필 공식"
+   },
+   {
+    "id": "search-console-crawl-stats",
+    "name": "Search Console 크롤링 통계",
+    "keyword": "{city} 홈페이지 크롤링 통계",
+    "angle": "Search Console 고객센터 공식"
+   },
+   {
+    "id": "rich-results-test",
+    "name": "리치 결과 테스트",
+    "keyword": "{city} 리치 결과 테스트",
+    "angle": "Search Console 고객센터 공식"
    }
   ]
  }
