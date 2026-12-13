@@ -917,6 +917,18 @@
     "name": "리치 결과 테스트",
     "keyword": "{city} 리치 결과 테스트",
     "angle": "Search Console 고객센터 공식"
+   },
+   {
+    "id": "search-console-users-permissions",
+    "name": "Search Console 사용자·권한",
+    "keyword": "{city} 서치콘솔 권한 추가",
+    "angle": "Search Console 고객센터 공식"
+   },
+   {
+    "id": "search-console-sitemaps-report",
+    "name": "Search Console 사이트맵 보고서",
+    "keyword": "{city} 사이트맵 보고서 오류",
+    "angle": "Search Console 고객센터 공식"
    }
   ]
  }
