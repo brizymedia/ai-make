@@ -929,6 +929,18 @@
     "name": "Search Console 사이트맵 보고서",
     "keyword": "{city} 사이트맵 보고서 오류",
     "angle": "Search Console 고객센터 공식"
+   },
+   {
+    "id": "search-console-ownership-verify",
+    "name": "Search Console 소유권 확인",
+    "keyword": "{city} 서치콘솔 소유권 확인",
+    "angle": "Search Console 고객센터 공식"
+   },
+   {
+    "id": "hreflang-localized-versions",
+    "name": "다국어 페이지 hreflang",
+    "keyword": "{city} 다국어 홈페이지 hreflang",
+    "angle": "Google 검색 센터 공식"
    }
   ]
  }
