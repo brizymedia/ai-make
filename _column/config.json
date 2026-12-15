@@ -941,6 +941,18 @@
     "name": "다국어 페이지 hreflang",
     "keyword": "{city} 다국어 홈페이지 hreflang",
     "angle": "Google 검색 센터 공식"
+   },
+   {
+    "id": "rich-results-report",
+    "name": "리치 결과 보고서",
+    "keyword": "{city} 리치 결과 보고서",
+    "angle": "Search Console 고객센터 공식"
+   },
+   {
+    "id": "google-local-ranking",
+    "name": "구글 지역 검색 순위",
+    "keyword": "{city} 구글 지도 검색 순위",
+    "angle": "Google 비즈니스 프로필 공식"
    }
   ]
  }
