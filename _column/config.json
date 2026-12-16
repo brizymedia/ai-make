@@ -953,6 +953,18 @@
     "name": "구글 지역 검색 순위",
     "keyword": "{city} 구글 지도 검색 순위",
     "angle": "Google 비즈니스 프로필 공식"
+   },
+   {
+    "id": "google-business-verification-methods",
+    "name": "구글 비즈니스 인증 방법",
+    "keyword": "{city} 구글 비즈니스 인증",
+    "angle": "Google 비즈니스 프로필 공식"
+   },
+   {
+    "id": "search-console-video-indexing",
+    "name": "동영상 색인 생성 보고서",
+    "keyword": "{city} 홈페이지 동영상 색인",
+    "angle": "Search Console 고객센터 공식"
    }
   ]
  }
