@@ -965,6 +965,18 @@
     "name": "동영상 색인 생성 보고서",
     "keyword": "{city} 홈페이지 동영상 색인",
     "angle": "Search Console 고객센터 공식"
+   },
+   {
+    "id": "search-console-discover-report",
+    "name": "디스커버 실적 보고서",
+    "keyword": "{city} 구글 디스커버 실적",
+    "angle": "Search Console 고객센터 공식"
+   },
+   {
+    "id": "search-console-reports-overview",
+    "name": "Search Console 보고서 한눈에",
+    "keyword": "{city} 서치콘솔 보고서 종류",
+    "angle": "Search Console 고객센터 공식"
    }
   ]
  }
