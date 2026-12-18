@@ -25,7 +25,7 @@ const SHEET_NAME = '문의접수';                // 저장될 시트 탭 이름
 const BRAND      = '큰길브리지';
 const TEL        = '1533-7295';
 const SITE       = 'https://www.ai-make.co.kr';  // 견적서 · 계약서가 있는 주소
-const VERSION    = '2026-11-19a';                // 배포 확인용 — 코드를 고칠 때마다 올린다. 주소 뒤에 ?ping=1 을 붙여 열면 이 값이 나온다
+const VERSION    = '2026-12-18a';                // 배포 확인용 — 코드를 고칠 때마다 올린다. 주소 뒤에 ?ping=1 을 붙여 열면 이 값이 나온다
 /** ───────────────────────────────────────── */
 
 
@@ -47,6 +47,7 @@ function 브랜드(d) {
   if (/\/hd-event|HD기획/.test(글)) return 'HD기획';
   if (/\/pro-event|프로이벤트/.test(글)) return '프로이벤트';
   if (/\/eventus|이벤투스|Eventoos/i.test(글)) return '이벤투스';
+  if (/blessing-channel|축복의 ?통로/.test(글)) return '축복의 통로';
   if (/edu-event|event-edu|이벤트와 교육연구소/.test(글)) return '이벤트와 교육연구소';
   if (/fj-event|F&J 이벤트/i.test(글)) return 'F&J 이벤트';
   if (/jino-company|jinocompany|지노컴퍼니/.test(글)) return '지노컴퍼니';
@@ -61,6 +62,7 @@ function 브랜드(d) {
  * 2026-10-03 — 제이식스미디어 · 힐링엔터테인먼트 · 한국체대 예그리나 · 행사ON · HD기획 · 프로이벤트 추가(각 사이트 brizymedia.github.io/<레포>).
  *   메일이 없는 곳(mail: '')은 큰길브리지만 받는다.
  * 2026-11-01 — 이벤투스(영어행사, www.englishevent.co.kr, 대표 이성진) 추가. 고객 요청: 홈페이지 문의를 대표 메일로도.
+ * 2026-12-18 — 축복의 통로(에이블 교회행사 전문팀, brizymedia.github.io/blessing-channel) 추가. 메일은 이벤투스와 같은 대표 메일.
  * 단, 「홈페이지 수정 요청」(사장님 수정 모드가 보내는 것)은 큰길브리지만 받는다.
  */
 const 고객사 = {
@@ -73,6 +75,7 @@ const 고객사 = {
   'HD기획': { mail: '16zone@hanmail.net', quote: 'https://brizymedia.github.io/hd-event/quote.html' },
   '프로이벤트': { mail: 'pro-event@daum.net', quote: 'https://brizymedia.github.io/pro-event/quote.html' },
   '이벤투스': { mail: 'sh712@daum.net', quote: '' },
+  '축복의 통로': { mail: 'sh712@daum.net', quote: '' },   // 2026-12-18 — 이벤투스(에이블) 두 번째 계약, 교회행사 전문
   // 2026-11-19 형님 지시 「각 회사 문의는 각 회사 대표 이메일로」 — 빠져 있던 세 곳 추가
   // (F&J · 지노는 견적서 · 계약서가 이제 자기 문의 서버로 가지만, 예전 화면이 남아 있을 때를 위해 같이 둔다)
   '이벤트와 교육연구소': { mail: 'ihahanara@gmail.com', quote: 'https://www.event-edu.co.kr/quote.html' },
