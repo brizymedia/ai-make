@@ -977,6 +977,18 @@
     "name": "Search Console 보고서 한눈에",
     "keyword": "{city} 서치콘솔 보고서 종류",
     "angle": "Search Console 고객센터 공식"
+   },
+   {
+    "id": "search-console-robots-report",
+    "name": "robots.txt 보고서",
+    "keyword": "{city} robots.txt 보고서",
+    "angle": "Search Console 고객센터 공식"
+   },
+   {
+    "id": "store-youtube-playlist",
+    "name": "가게 유튜브 재생목록",
+    "keyword": "{city} 가게 유튜브 재생목록",
+    "angle": "YouTube 고객센터 공식"
    }
   ]
  }
