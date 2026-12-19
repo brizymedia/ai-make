@@ -989,6 +989,18 @@
     "name": "가게 유튜브 재생목록",
     "keyword": "{city} 가게 유튜브 재생목록",
     "angle": "YouTube 고객센터 공식"
+   },
+   {
+    "id": "google-review-fake-engagement",
+    "name": "구글 리뷰 허위 참여 정책",
+    "keyword": "{city} 구글 리뷰 이벤트 금지",
+    "angle": "Google 지도 정책 공식"
+   },
+   {
+    "id": "google-business-policy-overview",
+    "name": "구글 비즈니스 프로필 정책",
+    "keyword": "{city} 구글 비즈니스 수정 거부",
+    "angle": "Google 비즈니스 프로필 공식"
    }
   ]
  }
