@@ -1001,6 +1001,18 @@
     "name": "구글 비즈니스 프로필 정책",
     "keyword": "{city} 구글 비즈니스 수정 거부",
     "angle": "Google 비즈니스 프로필 공식"
+   },
+   {
+    "id": "search-console-performance-compare",
+    "name": "실적 보고서 필터·비교",
+    "keyword": "{city} 서치콘솔 실적 비교",
+    "angle": "Search Console 고객센터 공식"
+   },
+   {
+    "id": "search-console-api-export",
+    "name": "Search Console API 내보내기",
+    "keyword": "{city} 서치콘솔 데이터 내보내기",
+    "angle": "Search Console 고객센터 공식"
    }
   ]
  }
