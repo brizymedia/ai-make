@@ -25,7 +25,7 @@ const SHEET_NAME = '문의접수';                // 저장될 시트 탭 이름
 const BRAND      = '큰길브리지';
 const TEL        = '1533-7295';
 const SITE       = 'https://www.ai-make.co.kr';  // 견적서 · 계약서가 있는 주소
-const VERSION    = '2026-12-18a';                // 배포 확인용 — 코드를 고칠 때마다 올린다. 주소 뒤에 ?ping=1 을 붙여 열면 이 값이 나온다
+const VERSION    = '2026-12-22a';                // 배포 확인용 — 코드를 고칠 때마다 올린다. 주소 뒤에 ?ping=1 을 붙여 열면 이 값이 나온다
 /** ───────────────────────────────────────── */
 
 
@@ -51,6 +51,7 @@ function 브랜드(d) {
   if (/edu-event|event-edu|이벤트와 교육연구소/.test(글)) return '이벤트와 교육연구소';
   if (/fj-event|F&J 이벤트/i.test(글)) return 'F&J 이벤트';
   if (/jino-company|jinocompany|지노컴퍼니/.test(글)) return '지노컴퍼니';
+  if (/\/sg-comm|xn--9t4b29bmo8ba02bs2s|에스지씨오엠엠|SG ?COMM/i.test(글)) return 'SG COMM';
   return /xn--wk0bn7yi8h24iszc|큰길이벤트/.test(글) ? '큰길이벤트기획' : BRAND;
 }
 
@@ -62,6 +63,7 @@ function 브랜드(d) {
  * 2026-10-03 — 제이식스미디어 · 힐링엔터테인먼트 · 한국체대 예그리나 · 행사ON · HD기획 · 프로이벤트 추가(각 사이트 brizymedia.github.io/<레포>).
  *   메일이 없는 곳(mail: '')은 큰길브리지만 받는다.
  * 2026-11-01 — 이벤투스(영어행사, www.englishevent.co.kr, 대표 이성진) 추가. 고객 요청: 홈페이지 문의를 대표 메일로도.
+ * 2026-12-22 — SG COMM(에스지씨오엠엠, 인천 행사대행 · 장비 렌탈, www.에스지씨오엠엠.kr, 대표 이서구) 추가.
  * 2026-12-18 — 축복의 통로(에이블 교회행사 전문팀, brizymedia.github.io/blessing-channel) 추가. 메일은 이벤투스와 같은 대표 메일.
  * 단, 「홈페이지 수정 요청」(사장님 수정 모드가 보내는 것)은 큰길브리지만 받는다.
  */
@@ -80,7 +82,8 @@ const 고객사 = {
   // (F&J · 지노는 견적서 · 계약서가 이제 자기 문의 서버로 가지만, 예전 화면이 남아 있을 때를 위해 같이 둔다)
   '이벤트와 교육연구소': { mail: 'ihahanara@gmail.com', quote: 'https://www.event-edu.co.kr/quote.html' },
   'F&J 이벤트': { mail: 'cwc9982@naver.com', quote: 'https://brizymedia.github.io/fj-event/quote.html' },
-  '지노컴퍼니': { mail: 'ghekddud1234@naver.com', quote: 'https://brizymedia.github.io/jino-company/quote.html' }
+  '지노컴퍼니': { mail: 'ghekddud1234@naver.com', quote: 'https://brizymedia.github.io/jino-company/quote.html' },
+  'SG COMM': { mail: 'sugoo99@naver.com', quote: 'https://www.xn--9t4b29bmo8ba02bs2s.kr/quote.html' }
 };
 function 받는사람(d) {
   const 곳 = 고객사[브랜드(d)];
