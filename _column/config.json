@@ -1013,6 +1013,12 @@
     "name": "Search Console API 내보내기",
     "keyword": "{city} 서치콘솔 데이터 내보내기",
     "angle": "Search Console 고객센터 공식"
+   },
+   {
+    "id": "google-business-reservations",
+    "name": "Google 예약 제공업체 연결",
+    "keyword": "{city} 구글 예약 버튼",
+    "angle": "Google 비즈니스 프로필 고객센터 공식"
    }
   ]
  }
