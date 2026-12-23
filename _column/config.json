@@ -1019,6 +1019,18 @@
     "name": "Google 예약 제공업체 연결",
     "keyword": "{city} 구글 예약 버튼",
     "angle": "Google 비즈니스 프로필 고객센터 공식"
+   },
+   {
+    "id": "google-business-auto-calls",
+    "name": "Google 자동 전화·문자 확인",
+    "keyword": "{city} 구글 자동 전화",
+    "angle": "Google 비즈니스 프로필 고객센터 공식"
+   },
+   {
+    "id": "ga4-realtime-report",
+    "name": "GA4 실시간 보고서",
+    "keyword": "{city} GA4 실시간 보고서",
+    "angle": "애널리틱스 고객센터 공식"
    }
   ]
  }
