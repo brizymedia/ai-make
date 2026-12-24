@@ -1031,6 +1031,18 @@
     "name": "GA4 실시간 보고서",
     "keyword": "{city} GA4 실시간 보고서",
     "angle": "애널리틱스 고객센터 공식"
+   },
+   {
+    "id": "ga4-traffic-acquisition",
+    "name": "GA4 트래픽 획득 보고서",
+    "keyword": "{city} GA4 유입 경로",
+    "angle": "애널리틱스 고객센터 공식"
+   },
+   {
+    "id": "ga4-utm-campaign-url",
+    "name": "UTM 캠페인 URL 만들기",
+    "keyword": "{city} UTM 링크",
+    "angle": "애널리틱스 고객센터 공식"
    }
   ]
  }
