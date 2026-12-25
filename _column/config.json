@@ -1043,6 +1043,18 @@
     "name": "UTM 캠페인 URL 만들기",
     "keyword": "{city} UTM 링크",
     "angle": "애널리틱스 고객센터 공식"
+   },
+   {
+    "id": "ga4-internal-traffic-filter",
+    "name": "GA4 내 접속 빼기(내부 트래픽 필터)",
+    "keyword": "{city} GA4 내부 트래픽",
+    "angle": "애널리틱스 고객센터 공식"
+   },
+   {
+    "id": "ga4-enhanced-measurement",
+    "name": "GA4 향상된 측정",
+    "keyword": "{city} GA4 향상된 측정",
+    "angle": "애널리틱스 고객센터 공식"
    }
   ]
  }
