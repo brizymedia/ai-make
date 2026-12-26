@@ -1055,6 +1055,18 @@
     "name": "GA4 향상된 측정",
     "keyword": "{city} GA4 향상된 측정",
     "angle": "애널리틱스 고객센터 공식"
+   },
+   {
+    "id": "ga4-landing-page-report",
+    "name": "GA4 방문 페이지 보고서",
+    "keyword": "{city} GA4 방문 페이지",
+    "angle": "애널리틱스 고객센터 공식"
+   },
+   {
+    "id": "ga4-data-retention",
+    "name": "GA4 데이터 보관 기간",
+    "keyword": "{city} GA4 데이터 보관",
+    "angle": "애널리틱스 고객센터 공식"
    }
   ]
  }
