@@ -1079,6 +1079,18 @@
     "name": "GA4 기간 비교",
     "keyword": "{city} GA4 기간 비교",
     "angle": "애널리틱스 고객센터 공식"
+   },
+   {
+    "id": "ga4-demographics-report",
+    "name": "GA4 인구통계 보고서",
+    "keyword": "{city} GA4 인구통계",
+    "angle": "애널리틱스 고객센터 공식"
+   },
+   {
+    "id": "ga4-tech-report",
+    "name": "GA4 기술 보고서(기기·브라우저)",
+    "keyword": "{city} GA4 기기 카테고리",
+    "angle": "애널리틱스 고객센터 공식"
    }
   ]
  }
