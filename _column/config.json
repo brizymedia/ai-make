@@ -1091,6 +1091,18 @@
     "name": "GA4 기술 보고서(기기·브라우저)",
     "keyword": "{city} GA4 기기 카테고리",
     "angle": "애널리틱스 고객센터 공식"
+   },
+   {
+    "id": "ga4-scheduled-email-report",
+    "name": "GA4 보고서 정기 이메일",
+    "keyword": "{city} GA4 보고서 이메일",
+    "angle": "애널리틱스 고객센터 공식"
+   },
+   {
+    "id": "ga4-report-share-export",
+    "name": "GA4 보고서 공유·내보내기",
+    "keyword": "{city} GA4 보고서 내보내기",
+    "angle": "애널리틱스 고객센터 공식"
    }
   ]
  }
