@@ -1103,6 +1103,18 @@
     "name": "GA4 보고서 공유·내보내기",
     "keyword": "{city} GA4 보고서 내보내기",
     "angle": "애널리틱스 고객센터 공식"
+   },
+   {
+    "id": "ga4-annotations",
+    "name": "GA4 보고서 주석",
+    "keyword": "{city} GA4 주석",
+    "angle": "애널리틱스 고객센터 공식"
+   },
+   {
+    "id": "ga4-comparisons",
+    "name": "GA4 비교 항목",
+    "keyword": "{city} GA4 비교 항목",
+    "angle": "애널리틱스 고객센터 공식"
    }
   ]
  }
