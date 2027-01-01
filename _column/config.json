@@ -1127,6 +1127,18 @@
     "name": "GA4 페이지 및 화면 보고서",
     "keyword": "{city} GA4 페이지 보고서",
     "angle": "애널리틱스 고객센터 공식"
+   },
+   {
+    "id": "ga4-path-exploration",
+    "name": "GA4 경로 탐색 분석",
+    "keyword": "{city} GA4 경로 탐색",
+    "angle": "애널리틱스 고객센터 공식"
+   },
+   {
+    "id": "ga4-funnel-exploration",
+    "name": "GA4 유입경로 탐색 분석",
+    "keyword": "{city} GA4 유입경로 탐색",
+    "angle": "애널리틱스 고객센터 공식"
    }
   ]
  }
